@@ -1,0 +1,64 @@
+# 🔹 Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 🔹 Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# 🔹 Environment variables
+.env
+.env.*
+
+# 🔹 Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 🔹 Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 🔹 Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+
+# 🔹 Jupyter Notebook
+.ipynb_checkpoints
+
+# 🔹 VS Code
+.vscode/
+
+# 🔹 PyCharm
+.idea/
+
+# 🔹 Mac / Windows system files
+.DS_Store
+Thumbs.db
+
+# 🔹 Logs
+*.log
+
+# 🔹 SQLite database (optional)
+*.sqlite3
+
+# 🔹 Temporary files
+*.tmp
+*.swp
+
+# 🔹 Flask specific
+instance/
+.webassets-cache
+
+# 🔹 Secrets / keys
+*.pem
+*.key
