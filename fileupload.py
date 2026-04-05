@@ -7,6 +7,7 @@ from bs4 import BeautifulSoup
 
 URL_ ="https://cgi-lib.berkeley.edu/ex/fup.cgi"
 
+#currently only text file
 
 with open("file.txt","r") as file_:
     content = file_.read()
